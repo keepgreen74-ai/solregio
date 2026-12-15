@@ -68,6 +68,30 @@ footer{background:#061524;color:white;padding:34px 5.5%;display:flex;align-items
 .footer-logo{height:110px;max-width:360px;object-fit:contain}footer p{max-width:420px;line-height:1.5;font-weight:700}
 @media(max-width:1000px){.nav{height:auto;padding:16px 5%;flex-wrap:wrap}.logo{height:72px}.navlinks{display:none}.hero-grid,.content,.info-grid{grid-template-columns:1fr}.hero-grid{padding-top:50px}.benefit-row{grid-template-columns:1fr 1fr}.dark-services{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){h1{font-size:3.25rem}.form-panel{padding:22px}.benefit-row,.dark-services{grid-template-columns:1fr}.brand-row img,.brand-row span{border-right:0;max-width:145px}.float-whatsapp img{width:78px;height:78px}footer{display:block;text-align:center}.footer-logo{margin-bottom:18px}}
+
+/* Ajuste de cabecera para pantallas angostas. */
+@media (max-width: 1000px) {
+  .nav { min-height: 64px; padding: 8px 5%; flex-wrap: nowrap; gap: 8px; }
+  .nav .logo { height: 48px; width: min(44%, 215px); max-width: 215px; object-position: left center; }
+  .whats-top { flex: 0 1 auto; gap: 6px; min-height: 44px; max-width: 54%; padding: 8px 11px; font-size: clamp(.78rem, 2.4vw, .95rem); line-height: 1.2; white-space: normal; }
+  .whats-top img { width: 22px; height: 22px; flex: 0 0 22px; }
+  .hero { min-height: 0; }
+}
+@media (max-width: 620px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 24px 5.5% 28px; }
+  .eyebrow { font-size: .82rem; margin-bottom: 10px; }
+  h1 { font-size: clamp(2.25rem, 9vw, 3.25rem); line-height: 1.02; }
+  .hero-copy { font-size: 1rem; line-height: 1.45; margin: 14px 0 18px; }
+  .hero-badges { column-gap: 16px; row-gap: 12px; }
+  .mini { gap: 8px; }
+  .mini i { width: 42px; height: 42px; flex: 0 0 42px; font-size: 1.35rem; border-width: 2px; }
+  .mini b { font-size: .9rem; }
+  .mini small { font-size: .83rem; }
+  .form-panel { padding: 18px; }
+  .float-whatsapp { right: max(12px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); }
+  .float-whatsapp img { width: 56px; height: 56px; }
+  .footer-logo { max-width: 100%; }
+}
 </style>
 </head>
 <body>
