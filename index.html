@@ -20,14 +20,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="inicio.css">
+  <script defer src="menu.js"></script>
 </head>
-<body class="theme-light">
+<body class="theme-light inicio">
   <header class="site-header">
     <div class="container nav">
       <a href="index.html" class="brand">
         <img src="logo-solregio-claro.png" alt="SolRegio" class="brand-logo">
       </a>
-      <nav class="nav-links">
+      <button class="menu" aria-expanded="false" aria-controls="enlaces">Menú ☰</button>
+      <nav id="enlaces" class="nav-links">
         <a href="#simulador">Simulador</a>
         <a href="#beneficios">Beneficios</a>
         <a href="#proceso">Proceso</a>

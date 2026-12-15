@@ -1,0 +1,28 @@
+.inicio .menu {display:none}
+@media(max-width:1100px){
+  .inicio .nav {flex-direction:row;min-height:60px;padding:6px 0;gap:8px}
+  .inicio .brand-logo {height:clamp(38px,11vw,50px);object-position:left center}
+  .inicio .menu {display:block;background:white;color:#103947;border:1px solid var(--line);border-radius:12px;padding:11px;font-weight:700;white-space:nowrap}
+  .inicio .nav-actions,.inicio .nav-links {display:none}
+  .inicio .menu[aria-expanded=true] + nav {display:grid;position:absolute;top:100%;left:0;width:100%;background:white;gap:0;box-shadow:var(--shadow);max-height:75svh;overflow:auto}
+  .inicio nav a {padding:13px 5%}
+  .inicio main [id] {scroll-margin-top:70px}
+}
+@media(max-width:700px){
+  .inicio .hero-home {padding:22px 0}
+  .inicio .hero-copy {display:flex;flex-direction:column;min-width:0}
+  .inicio .hero-copy h1 {font-size:clamp(28px,8vw,40px);line-height:1.06;margin:14px 0}
+  .inicio .hero-copy .eyebrow {font-size:11px;letter-spacing:.04em;padding:6px 10px;align-self:start}
+  .inicio .hero-actions {margin:4px 0;gap:8px}
+  .inicio .hero-copy p,.inicio .hero-points {order:1;font-size:15px;line-height:1.55;margin:14px 0 0}
+  .inicio .btn,.inicio [class^=btn-whatsapp] {white-space:normal;text-align:center;padding:10px;font-size:14px}
+  .inicio .hero-visual {min-height:0;background-position:center 38%;background-size:cover}
+  .inicio .hero-visual-content {position:static;padding:28px 18px 14px}
+  .inicio .hero-visual-content h2 {font-size:24px}
+  .inicio .hero-visual-content p {line-height:1.45}
+}
+@media(max-width:980px){
+  .inicio .contact-strip {display:grid;grid-template-columns:minmax(0,1fr);padding:18px}
+  .inicio .cta-buttons {min-width:0}
+  .inicio .cta-buttons a {white-space:normal!important;max-width:100%}
+}
